@@ -7,5 +7,5 @@ wordcloud
 kagglehub
 fastapi
 uvicorn[standard]
-pydantic==2.9.2
-pandas==2.2.2
+pydantic
+pandas
